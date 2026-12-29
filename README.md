@@ -4,43 +4,40 @@
 
 This project explores the Titanic dataset to understand which factors may have affected passengers' chances of survival. It looks at the data, asks questions, and finds patterns that may explain why some passengers survived while others did not.
 
+**Current stage:** Stage 2 - Data Understanding and Preparation.
+
 ## Project Objectives
 
-The main goal of this project is to understand how passenger information is related to survival.
-
-During the analysis, we will try to answer questions such as:
+The main goal is to understand how passenger information is related to survival. We try to answer:
 
 - Did gender affect the chances of survival?
 - Did children have a better chance of survival than adults?
-- Did first-class passengers have a higher survival rate than second- and third-class passengers?
+- Did first-class passengers have a higher survival rate?
 - Was ticket price related to survival?
-- Did passengers traveling with their families have different survival rates?
-- Did the passenger's port of embarkation affect their chances of survival?
+- Did passengers traveling with family have different survival rates?
+- Did the port of embarkation affect survival?
 - Which passenger details were most related to survival?
-
-By answering these questions, we hope to find patterns in the data and understand which factors had the strongest connection to survival.
 
 ## Dataset
 
 The dataset is taken from the instructor's GitHub repository:
+[Data Science Projects - Titanic Survival Prediction](https://github.com/asabbah44/Data-Science-Projects/tree/main/Titanic%20Survival%20Prediction)
 
-[Data Science Projects – Titanic Survival Prediction](https://github.com/asabbah44/Data-Science-Projects/tree/main/Titanic%20Survival%20Prediction)
-
-The dataset has two CSV files:
-
-- `titanic_train.csv`: Contains passenger information and survival results. This will be the main file used in our analysis.
-- `titanic_test.csv`: Contains passenger information that can also be used to explore the data.
+- `titanic_test.csv`: The main file used in the analysis, because it keeps the original missing values.
+- `titanic_train.csv`: The same passengers, with missing ages already filled. It is not used.
 
 ## Project Structure
 
 ```text
 Comp4381-Sec1-1230412-Phase1/
-│
 ├── data/
-│   └── raw/
-│       ├── titanic_train.csv
-│       └── titanic_test.csv
-│
+│   ├── raw/
+│   │   ├── titanic_train.csv
+│   │   └── titanic_test.csv
+│   └── processed/
+│       └── titanic_clean.csv
+├── Titanic_Survival_Analysis.ipynb
+├── Tala Qassarwa_COMP4381_Section 1_Stage 2.ipynb
 ├── .gitignore
 └── README.md
 ```
@@ -52,19 +49,18 @@ Comp4381-Sec1-1230412-Phase1/
 - Pandas
 - NumPy
 - Matplotlib
-- Seaborn
 
 ## How to Run
 
 1. Clone this repository.
-2. Make sure Python and Jupyter Notebook are installed.
-3. Open the project folder.
-4. Open the Jupyter Notebook.
-5. Run the notebook cells to explore and analyze the data.
+2. Install the libraries: `pip install pandas numpy matplotlib jupyter`
+3. Open the project folder and start Jupyter Notebook.
+4. Open the Stage 2 notebook.
+5. Run all cells.
 
 ## Course Information
 
-COMP4381 – Data Science and Analytics
+COMP4381 - Data Science and Analytics
 
 ## Student Information
 
